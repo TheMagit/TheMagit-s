@@ -1,5 +1,5 @@
 body {
-    font-family: Montserrat;
+    font-family: montserrat;
     font-size: 18px;
     color: white;
     text-align: center;
@@ -9,3 +9,30 @@ body {
 a {
     color:#bad80b;
 }
+
+ul {
+    list-style: none; /* Убираем точки перед пунктами списка */
+    padding: 0; /* Убираем отступы */
+    margin: 0; /* Убираем внешние отступы */
+}
+
+div a {
+    color: #bad80b; /* Текст белого цвета */
+    background-color: rgba(0, 0, 0, 0.2); /* Полупрозрачный черный фон */
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    display: inline-block;
+    backdrop-filter: blur(10px); /* Размытие заднего фона */
+    -webkit-backdrop-filter: blur(10px); /* Поддержка для Safari */
+    border: 1px solid rgba(255, 255, 255, 0.3); /* Полупрозрачная белая обводка */
+  }
+  
+  div a:hover {
+    background-color: rgba(0, 0, 0, 0.4); /* Более насыщенный черный при наведении */
+    transform: scale(1.05); /* Легкое увеличение при наведении */
+  }
+  
