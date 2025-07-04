@@ -17,8 +17,8 @@ ul {
 }
 
 div a {
-    color: #bad80b; /* Текст белого цвета */
-    background-color: rgba(0, 0, 0, 0.2); /* Полупрозрачный черный фон */
+    color: #bad80b;
+    background-color: rgba(0, 0, 0, 0.2);
     text-decoration: none;
     padding: 10px 20px;
     margin: 5px;
@@ -26,9 +26,9 @@ div a {
     font-size: 1.1rem;
     transition: background-color 0.3s ease, transform 0.3s ease;
     display: inline-block;
-    backdrop-filter: blur(10px); /* Размытие заднего фона */
-    -webkit-backdrop-filter: blur(10px); /* Поддержка для Safari */
-    border: 1px solid rgba(255, 255, 255, 0.3); /* Полупрозрачная белая обводка */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px); /* ох уж эти яблочники */
+    border: 1px solid rgba(255, 255, 255, 0.3); 
   }
   
   div a:hover {
