@@ -42,22 +42,70 @@
   </div>
   </main>
     
-    <img src="https://media.tenor.com/dpze2eBEyuAAAAAi/alien-pls.gif" alt="alienpls" width="97" height="123"/>
-    <img scr="https://media1.tenor.com/m/Fa7F7MYpi6MAAAAd/otag-cat.gif" alt="otag" width="256" height="128"/>
-    <img scr="https://cdn.discordapp.com/attachments/1352679858127376404/1365802029217349752/bopcat-4x.gif?ex=6868f083&is=68679f03&hm=2b2e6f34e275d3e682a3083dabdb84b690de6af2cdf8ac932c7a59181f39f78a" alt="bopcat" width="128" height="128"/>
-    
-    <video controls width="250">
-  <source src="/shared-assets/videos/flower.mp4" type="video/mp4" />
-  <a href="/shared-assets/videos/flower.mp4">MP4</a>
-  video.
-</video>
+    <img src="https://media.tenor.com/dpze2eBEyuAAAAAi/alien-pls.gif" alt="alienpls" width="97" height="123"/> <!--где моя тарелка с желтой полосой-->
+</body>
+        <style>
+      html {
+        font-family: montserrat;
+      }
 
-      <iframe width="560" height="315" 
+      body {
+        width: 50%;
+        max-width: 800px;
+        min-width: 480px;
+        margin: 0 auto;
+      }
+      
+      .form input[type="number"] {
+        width: 200px;
+      }
+
+      .lastResult {
+        color: white;
+        padding: 3px;
+      }
+    </style>
+  <body>
+    <h1>Угадай число</h1>
+
+    <p>Число от 1 до 100. У тебя есть 10 попыток. Игра покажет, твой ответ выше, или ниже заданного числа.</p>
+
+    <div class="form">
+      <label for="guessField">Введи число: </label>
+      <input type="number" min="1" max="100" required id="guessField" class="guessField">
+      <input type="submit" value="Enter" class="guessSubmit">
+    </div>
+
+    <div class="resultParas">
+      <p class="guesses"></p>
+      <p class="lastResult"></p>
+      <p class="lowOrHi"></p>
+    </div>
+
+    <script>
+
+      var randomNumber = Math.floor(Math.random() * 100) + 1;
+
+      var guesses = document.querySelector('.guesses');
+      var lastResult = document.querySelector('.lastResult');
+      var lowOrHi = document.querySelector('.LowOrHi');
+
+      var guessSubmit = document.querySelector('.guessSubmit');
+      var guessField = document.querySelector('.guessField')
+
+      var guessCount = 1;
+      var resetButton;
+
+
+    </script>
+    </body>
+
+      <!-- <iframe width="560" height="315" 
     src="https://www.youtube.com/embed/GGb3iBh7B-Y" 
     title="YouTube video player" frameborder="0" 
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     referrerpolicy="strict-origin-when-cross-origin"
-    allowfullscreen></iframe>
+    allowfullscreen></iframe> -->
 
     <!--<ul>
     <strong>Правила Приватного Minecraft Сервера</strong>
@@ -81,5 +129,4 @@
       <li>Если у вас возникли проблемы с другими игроками или нужна помощь, обратитесь к модераторам.</li>
       <li><strong>Несоблюдение этих правил может привести к временной блокировке или бану на сервере.</strong></li>
     </ul>-->
-  </body>
 </html>               
