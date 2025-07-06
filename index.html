@@ -100,12 +100,11 @@
         var userGuess = Number(guessField.value);
         if (guessCount === 1) {
             guesses.textContent = "Предыдущие попытки: ";
-          
         }
       guesses.textContent += userGuess + " ";
 
       if (userGuess === randomNumber) {
-        kastResult.textContent = "URAyaderka";
+        lastResult.textContent = "URAyaderka";
         lastResult.style.backgroundColor = "green";
         lowOrHi.textContent = "";
         setGameOver();
@@ -137,9 +136,9 @@
 
       function setGameOver() {
         guessField.disabled = true;
-        guessSubmitt.disabled = true;
+        guessSumbit.disabled = true;
         resetButton = document.createElement("button");
-        resetBurron.textContent = "Начни заново🍐"
+        resetButton.textContent = "Начни заново🍐"
         document.body.appendChild(resetButton);
         resetButton.addEventListener("click", resetGame);
       }
@@ -154,7 +153,7 @@
 
         resetButton.parentNode.removeChild(resetButton);
       
-        guessField.disabled = flase;
+        guessField.disabled = false;
         guessSubmit.disabled = false;
         guessFiels.value = "";
         guessField.focus();
@@ -164,7 +163,12 @@
         randomNumber = Math.floor(Math.random() * 100) + 1;
       }
 
-      resetButton
+      var name = "Bingo";
+      name;
+      var hello = " says hello!";
+      hello;
+      var greeting = name + hello;
+      greeting;
     
       </script>
     </body>
