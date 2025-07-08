@@ -88,7 +88,7 @@
 
       var guesses = document.querySelector('.guesses');
       var lastResult = document.querySelector('.lastResult');
-      var lowOrHi = document.querySelector('.LowOrHi');
+      var lowOrHi = document.querySelector('.lowOrHi');
 
       var guessSubmit = document.querySelector('.guessSubmit');
       var guessField = document.querySelector('.guessField')
@@ -116,7 +116,7 @@
         lastResult.style.backgroundColor = "red";
         if (userGuess < randomNumber) {
           lowOrHi.textContent = "Последняя догадка была слишком низкой!";
-        } else if (userGuess > rendomNumber) {
+        } else if (userGuess > randomNumber) {
           lowOrHi.textContent = "Последняя догадка была слишком высокой!";
         }
       }
@@ -136,9 +136,9 @@
 
       function setGameOver() {
         guessField.disabled = true;
-        guessSumbit.disabled = true;
+        guessSubmit.disabled = true;
         resetButton = document.createElement("button");
-        resetButton.textContent = "Начни заново🍐"
+        resetButton.textContent = "Начни заново🍐";
         document.body.appendChild(resetButton);
         resetButton.addEventListener("click", resetGame);
       }
@@ -155,20 +155,13 @@
       
         guessField.disabled = false;
         guessSubmit.disabled = false;
-        guessFiels.value = "";
+        guessField.value = "";
         guessField.focus();
 
         lastResult.style.backgroundColor = "white";
 
         randomNumber = Math.floor(Math.random() * 100) + 1;
       }
-
-      var name = "Bingo";
-      name;
-      var hello = " says hello!";
-      hello;
-      var greeting = name + hello;
-      greeting;
     
       </script>
     </body>
