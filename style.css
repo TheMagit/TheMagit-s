@@ -1,23 +1,66 @@
+:root{
+  --base-color: #181818;
+  --text-color: white;
+  --link-color: #bad80b;
+}
+
 body {
     font-family: "Montserrat", sans-serif;
     font-size: 18px;
-    color: white;
+    color: var(--text-color);
+    background-color: var(--base-color);
     text-align: center;
-    background-color: #181818
 }
 
-a {
-    color:#bad80b;
+body.lightTheme {
+  --text-color: #1f1f1f;
+  --base-color: #f4f5ef;
+  --link-color: #001408;
 }
+
+#theme-switch{
+  height: 50px;
+  width: 50px;
+  padding: 0;
+  border-radius: 50%;
+  padding: 0;
+  border-radius: 50%;
+  --bg-color: var(--base-variant);
+  display: flex;
+  justify-content: center;
+  align-items:center;
+  position: fixed;
+  top: 20px;
+  right: 20px;
+}
+#theme-switch svg{
+  fill: var(--primary-color);
+}
+
+#theme-switch svg:last-child{
+  display: none;
+}
+
+.lightTheme #theme-switch svg:first-child{
+  display: none;
+}
+
+.lightTheme #theme-switch svg:last-child{
+  display: block;
+}
+
+/*a {
+    color:#bad80b;
+}*/
 
 ul {
-    list-style: none; /* Убираем точки перед пунктами списка */
-    padding: 0; /* Убираем отступы */
-    margin: 0; /* Убираем внешние отступы */
+    list-style: none;
+    padding: 0;
+    margin: 0;
 }
 
 div a {
-    color: #bad80b;
+    color: var(--link-color);
     background-color: rgba(0, 0, 0, 0.2);
     text-decoration: none;
     padding: 10px 20px;
@@ -27,12 +70,59 @@ div a {
     transition: background-color 0.3s ease, transform 0.3s ease;
     display: inline-block;
     backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px); /* ох уж эти яблочники */
+    -webkit-backdrop-filter: blur(10px); 
     border: 1px solid rgba(255, 255, 255, 0.3); 
   }
   
   div a:hover {
-    background-color: rgba(0, 0, 0, 0.4); /* Более насыщенный черный при наведении */
-    transform: scale(1.05); /* Легкое увеличение при наведении */
+    background-color: rgba(0, 0, 0, 0.4);
+    transform: scale(1.05);
   }
   
+.theme-toggle {
+  --size: 2rem;
+
+  background: none;
+  border: none;
+  padding: 0;
+
+  inline-size: var(--size);
+  block-size: var(--size);
+  aspect-ratio: 1;
+  border-radius: 50%;
+
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  outline-offset: 5px;
+
+  & > svg {
+    inline-size: 100%;
+    block-size: 100%;
+    stroke-linecap: round;
+  }
+    @media (hover: none) {
+    --size: 48px;
+  }
+}
+
+.sun-and-moon {
+  & > :is(.moon, .sun, .sun-beams) {
+    transform-origin: center center;
+  }
+
+  & > :is(.moon, .sun) {
+    fill: var(--icon-fill);
+
+   
+      fill: var(--icon-fill-hover);
+    }
+  }
+
+  & > .sun-beams {
+    stroke: var(--icon-fill);
+    stroke-width: 2px;
+
+    
+      stroke: var(--icon-fill-hover);
+    }
