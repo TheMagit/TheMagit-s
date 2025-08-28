@@ -16,6 +16,7 @@ body.lightTheme {
   --text-color: #1f1f1f;
   --base-color: #f4f5ef;
   --link-color: #001408;
+  border-radius: 20px;
 }
 
 #theme-switch{
@@ -106,23 +107,9 @@ div a {
   }
 }
 
-.sun-and-moon {
-  & > :is(.moon, .sun, .sun-beams) {
-    transform-origin: center center;
-  }
-
-  & > :is(.moon, .sun) {
-    fill: var(--icon-fill);
-
-   
-      fill: var(--icon-fill-hover);
-    }
-  }
-
-  & > .sun-beams {
-    stroke: var(--icon-fill);
-    stroke-width: 2px;
-
-    
-      stroke: var(--icon-fill-hover);
-    }
+.imageBanner {
+  width: 400px;
+  height: 200px;
+  border-radius: 20px;
+  background-position: center;
+}
