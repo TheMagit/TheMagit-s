@@ -1,11 +1,12 @@
 :root{
-  --base-color: #181818;
+  --base-color: #12140d;
   --text-color: white;
-  --link-color: #bad80b;
+  --link-color: #b9cf83;
 }
 
 body {
-    font-family: "Montserrat", sans-serif;
+    font-family: "Google Sans Code", monospace;
+    font-weight: 900;
     font-size: 18px;
     color: var(--text-color);
     background-color: var(--base-color);
@@ -15,7 +16,7 @@ body {
 body.lightTheme {
   --text-color: #1f1f1f;
   --base-color: #f4f5ef;
-  --link-color: #001408;
+  --link-color: #ffffff;
   border-radius: 20px;
 }
 
@@ -62,21 +63,18 @@ ul {
 
 div a {
     color: var(--link-color);
-    background-color: rgba(0, 0, 0, 0.2);
+    background-color: #3b4d0f;
     text-decoration: none;
-    padding: 10px 20px;
+    padding: 10px 15px;
     margin: 5px;
-    border-radius: 10px;
+    border-radius: 69px;
     font-size: 1.1rem;
     transition: background-color 0.3s ease, transform 0.3s ease;
-    display: inline-block;
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px); 
-    border: 1px solid rgba(255, 255, 255, 0.3); 
+    display: inline-block; 
   }
   
   div a:hover {
-    background-color: rgba(0, 0, 0, 0.4);
+    background-color: #263500 ;
     transform: scale(1.05);
   }
   
