@@ -72,6 +72,12 @@ div a {
     transition: background-color 0.3s ease, transform 0.3s ease;
     display: inline-block; 
   }
+#my-banner .kao-banner a {
+  background-color: transparent;;
+}
+#my-banner .kao-banner {
+  border-radius: 60px;
+}
   
   div a:hover {
     background-color: #263500 ;
