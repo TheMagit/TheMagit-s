@@ -27,7 +27,7 @@ var randomNumber = Math.floor(Math.random() * 100) + 1;
         setGameOver();
       } else {
         lastResult.textContent = "Неправильно!";
-        lastResult.style.backgroundColor = "red";
+        lastResult.style.backgroundColor = "#de3730";
         if (userGuess < randomNumber) {
           lowOrHi.textContent = "Последняя догадка была слишком низкой!";
         } else if (userGuess > randomNumber) {
@@ -43,7 +43,7 @@ var randomNumber = Math.floor(Math.random() * 100) + 1;
 
       var name = "Bingo";
       name;
-      var kello = "says hello!";
+      var hello = "says hello!";
       hello;
       var greeting = name + hello;
       greeting;
